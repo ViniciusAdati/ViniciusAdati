@@ -32,9 +32,9 @@ I build software end to end, from the database to the screen, and I'm specializi
 | **[Portfolio](https://viniciusadati.github.io/portifolio/)** · [code](https://github.com/ViniciusAdati/portifolio) | My personal site, with experience and projects | TypeScript |
 | **BoundCards** *(in development)* | Marketplace for Riftbound card singles. Paste your deck list and an exact optimizer (integer programming with HiGHS) picks the sellers that make the whole cart cheapest, shipping included | Next.js · React · TypeScript · Supabase · Drizzle |
 | **QuizRift** *(in development)* | Riftbound puzzle quiz: you get a board state and must find the play that wins the turn, with drag and drop on a full-screen table | TypeScript · JavaScript |
-| **[FarmTech Solutions](https://github.com/ViniciusAdati/FarmTech_Solutions)** · FIAP | Smart irrigation: ESP32 sensors (moisture, pH, NPK) plus weather forecast, data in Oracle Cloud, a scikit-learn model and a Streamlit dashboard. [IoT prototype](https://github.com/ViniciusAdati/FarmTech-IoT-Irrigation) | Python · C++ · ESP32 · Streamlit |
+| **[FarmTech Solutions](https://github.com/ViniciusAdati/farmtech-irrigation-ml-dashboard)** · FIAP | Smart irrigation: ESP32 sensors (moisture, pH, NPK) plus weather forecast, data in Oracle Cloud, a scikit-learn model and a Streamlit dashboard. [IoT prototype](https://github.com/ViniciusAdati/farmtech-iot-irrigation-esp32) | Python · C++ · ESP32 · Streamlit |
 | **SegurAÍ** · FIAP, Sompo Challenge | Platform that uses AI and data to prevent agricultural losses before they happen | Fullstack · AI · Data |
-| **[CaneGuard](https://github.com/ViniciusAdati/cap6-fase2)** · FIAP | Monitors losses in mechanized sugarcane harvesting, combining field, lab and weather data | Python · Oracle · OpenWeather API |
+| **[CaneGuard](https://github.com/ViniciusAdati/caneguard-harvest-loss-monitor)** · FIAP | Monitors losses in mechanized sugarcane harvesting, combining field, lab and weather data | Python · Oracle · Open-Meteo API |
 
 More FIAP work: [crop prediction with ML](https://github.com/ViniciusAdati/agro-crop-prediction-ml) · [corn and soybean price analysis in R](https://github.com/ViniciusAdati/agro-market-analysis-R)
 
